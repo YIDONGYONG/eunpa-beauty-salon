@@ -38,7 +38,7 @@ gem "image_processing", "~> 1.2"
 gem "bcrypt", "~> 3.1"
 
 # 韓国語・英語の日付・数値・検証メッセージの翻訳
-gem "rails-i18n", "~> 8.0"
+gem "rails-i18n", "~> 8.1"
 
 group :development, :test do
   # .env ファイルの読み込み（Docker の外で実行するとき）
